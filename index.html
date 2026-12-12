@@ -1,113 +1,649 @@
-From: <Saved by Blink>
-Snapshot-Content-Location: https://manyan8063-lang.github.io/Cleancity/
-Subject: CleanCity
-Date: Fri, 11 Dec 2026 17:46:18 GMT
-MIME-Version: 1.0
-Content-Type: multipart/related;
-	type="text/html";
-	boundary="----MultipartBoundary--FieBwGaORhQ2EwENyOpesLrcmWmruWehSxZySF3Ful----"
+<!DOCTYPE html>  <html lang="en">  
+<head>  
+<meta charset="UTF-8">  
+<meta name="viewport" content="width=device-width, initial-scale=1.0">  
+<title>CleanCity | Smart Waste Management</title>  <style>  
+* {  
+    box-sizing: border-box;  
+}  
+  
+body {  
+    font-family: Arial, sans-serif;  
+    margin: 0;  
+    background: #071b14;  
+    color: #f1fff5;  
+}  
+  
+header {  
+    background: linear-gradient(135deg, #0b3022, #126b43);  
+    text-align: center;  
+    padding: 30px 15px;  
+}  
+  
+header h1 {  
+    font-size: 35px;  
+    margin: 5px;  
+    color: #a7f3c0;  
+}  
+  
+header p {  
+    color: #d5f5df;  
+}  
+  
+nav {  
+    background: #0b251b;  
+    padding: 12px;  
+    text-align: center;  
+    position: sticky;  
+    top: 0;  
+    z-index: 10;  
+}  
+  
+nav button {  
+    background: transparent;  
+    color: white;  
+    border: 1px solid #28734d;  
+    padding: 10px 13px;  
+    margin: 4px;  
+    border-radius: 6px;  
+    cursor: pointer;  
+}  
+  
+nav button:hover {  
+    background: #16834a;  
+}  
+  
+.container {  
+    background: #10291e;  
+    border: 1px solid #24553b;  
+    margin: 20px auto;  
+    padding: 22px;  
+    border-radius: 12px;  
+    width: 92%;  
+    max-width: 850px;  
+    box-shadow: 0 5px 15px #00000030;  
+}  
+  
+h2 {  
+    color: #8ee6ac;  
+}  
+  
+h3 {  
+    color: #a7f3c0;  
+}  
+  
+input, textarea, select {  
+    width: 100%;  
+    padding: 12px;  
+    margin: 9px 0 16px;  
+    border: 1px solid #367451;  
+    border-radius: 7px;  
+    background: #193b2b;  
+    color: white;  
+}  
+  
+input::placeholder, textarea::placeholder {  
+    color: #b6d5c0;  
+}  
+  
+input[type="file"] {  
+    background: #193b2b;  
+}  
+  
+label {  
+    color: #d8f5e1;  
+    font-weight: bold;  
+}  
+  
+.action {  
+    background: #16834a;  
+    color: white;  
+    border: none;  
+    padding: 13px;  
+    border-radius: 7px;  
+    width: 100%;  
+    font-size: 16px;  
+    cursor: pointer;  
+}  
+  
+.action:hover {  
+    background: #20a65f;  
+}  
+  
+.hidden {  
+    display: none;  
+}  
+  
+.hero {  
+    text-align: center;  
+    padding: 35px 15px;  
+    background: linear-gradient(135deg, #103b29, #071b14);  
+    border-radius: 10px;  
+}  
+  
+.hero h2 {  
+    font-size: 28px;  
+}  
+  
+.feature {  
+    background: #193b2b;  
+    padding: 16px;  
+    margin-top: 14px;  
+    border-radius: 9px;  
+    border-left: 4px solid #38b76b;  
+}  
+  
+.complaint {  
+    background: #193b2b;  
+    padding: 15px;  
+    margin: 15px 0;  
+    border-radius: 9px;  
+    border: 1px solid #367451;  
+    overflow-wrap: anywhere;  
+}  
+  
+.complaint img {  
+    display: block;  
+    max-width: 100%;  
+    max-height: 250px;  
+    margin-top: 12px;  
+    border-radius: 8px;  
+}  
+  
+#photoPreview {  
+    display: none;  
+    max-width: 220px;  
+    max-height: 220px;  
+    margin: 10px 0;  
+    border-radius: 8px;  
+}  
+  
+.stat {  
+    background: #193b2b;  
+    border: 1px solid #367451;  
+    padding: 15px;  
+    border-radius: 8px;  
+    margin: 8px 0;  
+    text-align: center;  
+}  
+  
+.stat strong {  
+    display: block;  
+    color: #8ee6ac;  
+    font-size: 25px;  
+}  
+  
+footer {  
+    background: #0b251b;  
+    color: #c7e6d1;  
+    text-align: center;  
+    padding: 22px;  
+    margin-top: 25px;  
+}  
+  
+.success {  
+    color: #8ee6ac;  
+    font-weight: bold;  
+}  
+  
+</style>  </head>  <body>  <header>  
+    <h1>🌿 CleanCity</h1>  
+    <p>Smart Public Waste Collection Monitoring System</p>  
+    <p>Building a Cleaner and Greener Tomorrow</p>  
+</header>  <nav>  
+    <button onclick="showPage('home')">Home</button>  
+    <button onclick="showPage('about')">About</button>  
+    <button onclick="showPage('complaint')">Register Complaint</button>  
+    <button onclick="showPage('view')">View Complaints</button>  
+    <button onclick="showPage('contact')">Contact</button>  
+    <button onclick="showPage('admin')">Admin</button>  
+</nav>  <!-- HOME PAGE -->  <div id="home" class="container">  
+    <div class="hero">  
+        <h2>Welcome to CleanCity</h2>  
+        <p>Let's work together for a cleaner and healthier environment.</p>  
+        <button class="action" onclick="showPage('complaint')">  
+            Report Waste Problem  
+        </button>  
+    </div>  <h2>Our Services</h2>  
 
+<div class="feature">  
+    <h3>📝 Complaint Registration</h3>  
+    <p>Citizens can report public waste problems.</p>  
+</div>  
 
-------MultipartBoundary--FieBwGaORhQ2EwENyOpesLrcmWmruWehSxZySF3Ful----
-Content-Type: text/html
-Content-ID: <frame-7C660EE63E77A75735E8F06921A7D145@mhtml.blink>
-Content-Transfer-Encoding: binary
-Content-Location: https://manyan8063-lang.github.io/Cleancity/
+<div class="feature">  
+    <h3>📷 Photo Upload</h3>  
+    <p>Upload garbage photographs as complaint evidence.</p>  
+</div>  
 
-<!DOCTYPE html><html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><link rel="stylesheet" type="text/css" href="cid:css-edba7e68-eaa9-4716-bb6e-8e371f41c79c@mhtml.blink" />
+<div class="feature">  
+    <h3>📊 Complaint Tracking</h3>  
+    <p>View complaint details and their current status.</p>  
+</div>  
 
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>CleanCity</title>
-
-</head>
-<body>
-
-<header>
-  <h1>🌱 CleanCity</h1>
-  <p>Together for a Cleaner and Greener City</p>
-</header>
-
-<div class="container">
-
-<div class="card">
-  <h2>Welcome to CleanCity!</h2>
-  <p>Report garbage problems in your area and help keep your city clean.</p>
+<div class="feature">  
+    <h3>♻️ Clean Environment</h3>  
+    <p>Support a cleaner and greener community.</p>  
 </div>
 
-<div class="card">
-  <h2>📝 Register a Complaint</h2>
+</div>  <!-- ABOUT PAGE -->  <div id="about" class="container hidden">  
+    <h2>About CleanCity</h2>  <p>  
+    CleanCity is a Public Waste Collection Monitoring System  
+    designed to help citizens report waste-related problems.  
+</p>  
 
-  <label>Your Name</label>
-  <input id="name" type="text" placeholder="Enter your name">
+<h3>Our Mission</h3>  
+<p>  
+    To encourage responsible waste management and improve  
+    cleanliness in public areas.  
+</p>  
 
-  <label>Problem Description</label>
-  <textarea id="description" placeholder="Describe the garbage problem"></textarea>
+<h3>Our Objectives</h3>  
+<ul>  
+    <li>Make complaint registration easier.</li>  
+    <li>Allow citizens to upload garbage photographs.</li>  
+    <li>Help administrators monitor complaints.</li>  
+    <li>Track complaint resolution status.</li>  
+    <li>Promote a clean environment.</li>  
+</ul>
 
-  <label>Upload Garbage Photo</label>
-  <input id="photo" type="file" accept="image/*">
-  <img id="preview" alt="Selected garbage photo">
+</div>  <!-- COMPLAINT PAGE -->  <div id="complaint" class="container hidden">  
+    <h2>Register a Complaint</h2>  <form id="complaintForm">  
 
-  <label>Location</label>
-  <input id="location" type="text" placeholder="Your location">
+    <label>Your Name</label>  
+    <input type="text" id="name"  
+    placeholder="Enter your name" required>  
 
-  <button>📍 Get GPS Location</button>
-  <p id="gpsMessage" class="small"></p>
+    <label>Address</label>  
+    <input type="text" id="address"  
+    placeholder="Enter location or address" required>  
 
-  <button>Submit Complaint</button>
+    <label>Waste Type</label>  
+    <select id="waste" required>  
+        <option value="">Select waste type</option>  
+        <option>Household Waste</option>  
+        <option>Plastic Waste</option>  
+        <option>Public Garbage</option>  
+        <option>Overflowing Dustbin</option>  
+    </select>  
 
-  <div id="message"></div>
+    <label>Description</label>  
+    <textarea id="description"  
+    placeholder="Describe the waste problem"  
+    rows="4" required></textarea>  
+
+    <label>Upload Garbage Photo</label>  
+    <input type="file" id="photo"  
+    accept="image/*" required>  
+
+    <img id="photoPreview" alt="Selected garbage photo preview">  
+
+    <button type="submit" class="action">  
+        Submit Complaint  
+    </button>  
+
+</form>  
+
+<p id="message"></p>
+
+</div>  <!-- VIEW COMPLAINTS PAGE -->  <div id="view" class="container hidden">  
+    <h2>Registered Complaints</h2>  
+    <div id="citizenList"></div>  
+</div>  <!-- CONTACT PAGE -->  <div id="contact" class="container hidden">  
+    <h2>Contact Us</h2>  <p>Have a question about CleanCity?</p>  
+<p>Use the complaint registration section to report waste problems.</p>  
+
+<div class="feature">  
+    <h3>🌿 CleanCity Project Team</h3>  
+    <p>Public Waste Collection Monitoring System</p>  
+    <p>Community Project</p>  
 </div>
 
-<div class="card">
-  <h2>🔍 Track Your Complaint</h2>
-  <input id="trackId" placeholder="Enter complaint ID">
-  <button>Track Complaint</button>
-  <div id="trackingResult"></div>
+</div>  <!-- ADMIN PAGE -->  <div id="admin" class="container hidden">  
+    <h2>Admin Portal</h2>  <div id="loginBox">  
+
+    <label>Username</label>  
+    <input type="text" id="username"  
+    placeholder="Enter admin username">  
+
+    <label>Password</label>  
+    <input type="password" id="password"  
+    placeholder="Enter password">  
+
+    <button class="action" onclick="login()">  
+        Login  
+    </button>  
+
+    <p id="loginMessage"></p>  
+</div>  
+
+<div id="dashboard" class="hidden">  
+
+    <h2>Admin Dashboard</h2>  
+
+    <div class="stat">  
+        Total Complaints  
+        <strong id="total">0</strong>  
+    </div>  
+
+    <div class="stat">  
+        Pending  
+        <strong id="pending">0</strong>  
+    </div>  
+
+    <div class="stat">  
+        In Progress  
+        <strong id="progress">0</strong>  
+    </div>  
+
+    <div class="stat">  
+        Resolved  
+        <strong id="resolved">0</strong>  
+    </div>  
+
+    <h2>Manage Complaints</h2>  
+
+    <div id="adminList"></div>  
+
+    <button class="action" onclick="logout()">  
+        Logout  
+    </button>  
+
 </div>
 
-<div class="card">
-  <h2>👨‍💼 Admin Dashboard</h2>
-  <button>View All Complaints</button>
-  <div id="adminResults"></div>
-</div>
-
-</div>
-
-
-
-
-
-</body></html>
-------MultipartBoundary--FieBwGaORhQ2EwENyOpesLrcmWmruWehSxZySF3Ful----
-Content-Type: text/css
-Content-Transfer-Encoding: binary
-Content-Location: cid:css-edba7e68-eaa9-4716-bb6e-8e371f41c79c@mhtml.blink
-
-@charset "utf-8";
-
-* { box-sizing: border-box; }
-
-body { margin: 0px; font-family: Arial, sans-serif; background: rgb(241, 248, 244); color: rgb(24, 59, 42); }
-
-header { background: rgb(22, 131, 74); color: white; padding: 22px; text-align: center; }
-
-header h1 { margin: 0px; }
-
-.container { max-width: 650px; margin: 25px auto; padding: 18px; }
-
-.card { background: white; padding: 20px; margin-bottom: 18px; border-radius: 12px; box-shadow: rgba(0, 0, 0, 0.067) 0px 2px 8px; }
-
-h2 { color: rgb(22, 131, 74); }
-
-input, textarea { width: 100%; padding: 12px; margin: 9px 0px 15px; border: 1px solid rgb(187, 187, 187); border-radius: 7px; }
-
-button { background: rgb(22, 131, 74); color: white; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; padding: 12px 18px; border-radius: 7px; margin: 5px 3px; cursor: pointer; }
-
-button:hover { background: rgb(16, 102, 56); }
-
-#preview { max-width: 100%; max-height: 200px; display: none; margin: 10px 0px; border-radius: 8px; }
-
-.result { background: rgb(229, 245, 233); padding: 12px; border-radius: 8px; margin-top: 12px; overflow-wrap: anywhere; }
-
-.small { color: rgb(82, 104, 90); font-size: 14px; }
-------MultipartBoundary--FieBwGaORhQ2EwENyOpesLrcmWmruWehSxZySF3Ful------
+</div>  <footer>  
+    <h3>🌿 CleanCity</h3>  
+    <p>Keep Your City Clean, Keep Your Future Green.</p>  
+    <p>Community Project | 2026</p>  
+</footer>  <script>  
+  
+// PAGE NAVIGATION  
+  
+function showPage(page) {  
+  
+    const pages = [  
+        "home", "about", "complaint",  
+        "view", "contact", "admin"  
+    ];  
+  
+    pages.forEach(function(p) {  
+        document.getElementById(p).classList.add("hidden");  
+    });  
+  
+    document.getElementById(page).classList.remove("hidden");  
+  
+    if (page === "view") {  
+        displayCitizen();  
+    }  
+}  
+  
+// GET COMPLAINTS FROM BROWSER STORAGE  
+  
+function getComplaints() {  
+    try {  
+        return JSON.parse(  
+            localStorage.getItem("cleanCityComplaints") || "[]"  
+        );  
+    } catch (error) {  
+        return [];  
+    }  
+}  
+  
+// PHOTO PREVIEW  
+  
+document.getElementById("photo").addEventListener("change", function() {  
+  
+    const file = this.files[0];  
+    const preview = document.getElementById("photoPreview");  
+  
+    if (file) {  
+        if (!file.type.startsWith("image/")) {  
+            alert("Please select an image file.");  
+            this.value = "";  
+            preview.style.display = "none";  
+            return;  
+        }  
+  
+        preview.src = URL.createObjectURL(file);  
+        preview.style.display = "block";  
+    } else {  
+        preview.style.display = "none";  
+    }  
+});  
+  
+// REGISTER COMPLAINT  
+  
+document.getElementById("complaintForm").addEventListener("submit", function(e) {  
+  
+    e.preventDefault();  
+  
+    const file = document.getElementById("photo").files[0];  
+  
+    if (!file) {  
+        alert("Please upload a garbage photo.");  
+        return;  
+    }  
+  
+    const reader = new FileReader();  
+  
+    reader.onload = function() {  
+  
+        const complaints = getComplaints();  
+  
+        const complaint = {  
+            id: Date.now(),  
+            name: document.getElementById("name").value,  
+            address: document.getElementById("address").value,  
+            waste: document.getElementById("waste").value,  
+            description: document.getElementById("description").value,  
+            photo: reader.result,  
+            status: "Pending"  
+        };  
+  
+        complaints.push(complaint);  
+  
+        try {  
+            localStorage.setItem(  
+                "cleanCityComplaints",  
+                JSON.stringify(complaints)  
+            );  
+  
+            document.getElementById("message").innerText =  
+                "Complaint registered successfully! Status: Pending.";  
+  
+            document.getElementById("message").className = "success";  
+  
+            document.getElementById("complaintForm").reset();  
+  
+            document.getElementById("photoPreview").style.display = "none";  
+  
+        } catch (error) {  
+            alert("Storage is full. Please try a smaller photo.");  
+        }  
+    };  
+  
+    reader.readAsDataURL(file);  
+});  
+  
+// DISPLAY CITIZEN COMPLAINTS  
+  
+function displayCitizen() {  
+  
+    const complaints = getComplaints();  
+    const list = document.getElementById("citizenList");  
+  
+    list.innerHTML = "";  
+  
+    if (complaints.length === 0) {  
+        list.innerText = "No complaints found.";  
+        return;  
+    }  
+  
+    complaints.forEach(function(c) {  
+  
+        const card = document.createElement("div");  
+        card.className = "complaint";  
+  
+        const title = document.createElement("h3");  
+        title.textContent = c.waste;  
+  
+        const name = document.createElement("p");  
+        name.textContent = "Name: " + c.name;  
+  
+        const address = document.createElement("p");  
+        address.textContent = "Address: " + c.address;  
+  
+        const description = document.createElement("p");  
+        description.textContent = "Description: " + c.description;  
+  
+        const status = document.createElement("p");  
+        status.textContent = "Status: " + c.status;  
+  
+        card.append(title, name, address, description, status);  
+  
+        if (c.photo) {  
+            const img = document.createElement("img");  
+            img.src = c.photo;  
+            img.alt = "Uploaded garbage photo";  
+            card.appendChild(img);  
+        }  
+  
+        list.appendChild(card);  
+    });  
+}  
+  
+// ADMIN LOGIN  
+  
+function login() {  
+  
+    const user = document.getElementById("username").value;  
+    const pass = document.getElementById("password").value;  
+  
+    if (user === "admin" && pass === "12345") {  
+  
+        document.getElementById("loginBox").classList.add("hidden");  
+        document.getElementById("dashboard").classList.remove("hidden");  
+  
+        displayAdmin();  
+  
+    } else {  
+  
+        document.getElementById("loginMessage").innerText =  
+            "Incorrect username or password.";  
+    }  
+}  
+  
+// DISPLAY ADMIN DASHBOARD  
+  
+function displayAdmin() {  
+  
+    const complaints = getComplaints();  
+    const list = document.getElementById("adminList");  
+  
+    list.innerHTML = "";  
+  
+    document.getElementById("total").innerText = complaints.length;  
+  
+    document.getElementById("pending").innerText =  
+        complaints.filter(c => c.status === "Pending").length;  
+  
+    document.getElementById("progress").innerText =  
+        complaints.filter(c => c.status === "In Progress").length;  
+  
+    document.getElementById("resolved").innerText =  
+        complaints.filter(c => c.status === "Resolved").length;  
+  
+    if (complaints.length === 0) {  
+        list.innerText = "No complaints found.";  
+        return;  
+    }  
+  
+    complaints.forEach(function(c) {  
+  
+        const card = document.createElement("div");  
+        card.className = "complaint";  
+  
+        const title = document.createElement("h3");  
+        title.textContent = c.waste;  
+  
+        const name = document.createElement("p");  
+        name.textContent = "Name: " + c.name;  
+  
+        const address = document.createElement("p");  
+        address.textContent = "Address: " + c.address;  
+  
+        const description = document.createElement("p");  
+        description.textContent = "Description: " + c.description;  
+  
+        const statusLabel = document.createElement("label");  
+        statusLabel.textContent = "Update Status";  
+  
+        const select = document.createElement("select");  
+  
+        ["Pending", "In Progress", "Resolved"].forEach(function(value) {  
+            const option = document.createElement("option");  
+            option.value = value;  
+            option.textContent = value;  
+  
+            if (c.status === value) {  
+                option.selected = true;  
+            }  
+  
+            select.appendChild(option);  
+        });  
+  
+        select.addEventListener("change", function() {  
+            updateStatus(c.id, this.value);  
+        });  
+  
+        card.append(title, name, address, description, statusLabel, select);  
+  
+        if (c.photo) {  
+            const img = document.createElement("img");  
+            img.src = c.photo;  
+            img.alt = "Uploaded garbage photo";  
+            card.appendChild(img);  
+        }  
+  
+        list.appendChild(card);  
+    });  
+}  
+  
+// UPDATE COMPLAINT STATUS  
+  
+function updateStatus(id, status) {  
+  
+    const complaints = getComplaints();  
+  
+    const updated = complaints.map(function(c) {  
+  
+        if (c.id === id) {  
+            c.status = status;  
+        }  
+  
+        return c;  
+    });  
+  
+    localStorage.setItem(  
+        "cleanCityComplaints",  
+        JSON.stringify(updated)  
+    );  
+  
+    displayAdmin();  
+}  
+  
+// ADMIN LOGOUT  
+  
+function logout() {  
+  
+    document.getElementById("dashboard").classList.add("hidden");  
+    document.getElementById("loginBox").classList.remove("hidden");  
+  
+    document.getElementById("username").value = "";  
+    document.getElementById("password").value = "";  
+    document.getElementById("loginMessage").innerText = "";  
+}  
+  
+</script>  </body>  
+</html>  
+ We can't add this code to git hub 
